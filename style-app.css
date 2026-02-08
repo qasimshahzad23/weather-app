@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(60deg, hsl(163, 20%, 24%), hsl(40, 35%, 22%));
+}
+
+.card {
+    background: linear-gradient(90deg, hsl(210, 100%, 75%), hsl(40, 100%, 75%));
+    padding: 50px;
+    box-shadow: 2px 2px 5px hsla(0, 0%, 0.5);
+    min-width: 300px;
+    width: 500px !important;
+    height: fit-content;
+    border-radius: 10px;
+}
+.weatherEmoji {
+  font-size: 85px; /* or any size you want */
+}
